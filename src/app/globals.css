@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display: "Plus Jakarta Sans", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-canvas: #FAF9F6;
+  --color-surface: #FFFFFF;
+  --color-surface-muted: #F4F2ED;
+  --color-border-subtle: #E7E5E0;
+  --color-border-strong: #D6D3CB;
+
+  --color-ink: #141619;
+  --color-ink-secondary: #4B525B;
+  --color-ink-muted: #707782;
+
+  --color-accent: #0F6B5B;
+  --color-accent-hover: #0B5649;
+  --color-accent-soft: #E6F4F1;
+  --color-accent-border: #B7DDD5;
+
+  --color-indigo-soft: #EDF2FF;
+  --color-indigo-ink: #364FC7;
+  --color-amber-soft: #FEF3C7;
+  --color-amber-ink: #B45309;
+  --color-rose-soft: #FEE4E2;
+  --color-rose-ink: #B42318;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+  }
+
+  ::selection {
+    background-color: #D2ECE6;
+    color: #0B5649;
+  }
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D6D3CB;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #B8B4AA;
+}
+
+/* Editorial card style */
+.careerly-card {
+  background-color: #FFFFFF;
+  border: 1px solid #E7E5E0;
+  border-radius: 1rem;
+  box-shadow: 0 1px 2px rgba(20, 22, 25, 0.03);
+}
+
+.careerly-card-interactive {
+  background-color: #FFFFFF;
+  border: 1px solid #E7E5E0;
+  border-radius: 1rem;
+  box-shadow: 0 1px 2px rgba(20, 22, 25, 0.03);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.careerly-card-interactive:hover {
+  border-color: #C7C3B9;
+  box-shadow: 0 8px 24px -8px rgba(20, 22, 25, 0.08);
+}
+
+/* Subtle dot pattern for hero canvas */
+.hero-grid-pattern {
+  background-image: radial-gradient(#D9D6CE 1px, transparent 1px);
+  background-size: 28px 28px;
+}
